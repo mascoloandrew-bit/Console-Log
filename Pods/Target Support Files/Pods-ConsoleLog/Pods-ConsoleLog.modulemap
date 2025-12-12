@@ -1,0 +1,6 @@
+framework module Pods_ConsoleLog {
+  umbrella header "Pods-ConsoleLog-umbrella.h"
+
+  export *
+  module * { export * }
+}

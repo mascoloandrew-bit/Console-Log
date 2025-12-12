@@ -1,0 +1,16 @@
+PODS:
+  - AMThemeables (0.0.2)
+
+DEPENDENCIES:
+  - AMThemeables (~> 0.0.1)
+
+SPEC REPOS:
+  https://bitbucket.org/AndrewMascoloJr/podspecs.git:
+    - AMThemeables
+
+SPEC CHECKSUMS:
+  AMThemeables: 9b3580d4232c148ea5b0490398dc09504236a9a9
+
+PODFILE CHECKSUM: da1e1a52cece6669f53adb563ecbe6f49a9c17f2
+
+COCOAPODS: 1.5.3

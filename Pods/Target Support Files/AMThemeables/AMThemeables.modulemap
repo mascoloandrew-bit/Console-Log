@@ -1,0 +1,6 @@
+framework module AMThemeables {
+  umbrella header "AMThemeables-umbrella.h"
+
+  export *
+  module * { export * }
+}
